@@ -82,22 +82,6 @@
 
 ---
 
-## 🐍 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/yogesh-dev02" alt="Yogesh's GitHub Contribution Calendar" width="100%"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yogesh-dev02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies"/>
-</p>
-
----
-
 ## 💻 Featured Projects
 
 <p align="center">
