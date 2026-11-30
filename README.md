@@ -71,17 +71,6 @@
 </p>
 
 ---
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <a href="https://github.com/yogesh-dev02">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=yogesh-dev02&theme=tokyo-night&hide_border=true&area=true" alt="Yogesh's GitHub Activity Graph" width="100%"/>
-  </a>
-</p>
-
----
-
 ## 💻 Featured Projects
 
 <p align="center">
