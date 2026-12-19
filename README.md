@@ -2,34 +2,39 @@
 
 **Aspiring Software Developer | BCA Student | C & Web Development**
 
-[Portfolio](https://yogesh-dev02.github.io/) · [LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) · [HackerRank](https://www.hackerrank.com/profile/2630177_Yogesh)
+[LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) · [HackerRank](https://www.hackerrank.com/profile/2630177_Yogesh)
 
 ## About me
 
-I am pursuing a Bachelor of Computer Applications at Pranveer Singh Institute of Technology (2026–2029). I enjoy building practical projects and developing my programming and problem-solving skills.
+I am pursuing a Bachelor of Computer Applications at PSIT (2026–2029), developing practical programming and problem-solving skills.
 
 ## Technical skills
 
 ![Skills](https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode)
 
-C programming, HTML, CSS, JavaScript, Git and GitHub.
+## Application projects
 
-## Featured projects
-
-| Project | Overview |
+| Project | Purpose |
 | --- | --- |
-| [Calculator](https://github.com/Yogesh-dev02/CodeAlpha_Calculator) | Menu-driven arithmetic and division-by-zero handling. |
-| [Matrix Operations](https://github.com/Yogesh-dev02/CodeAlpha_MatrixOperations) | Matrix addition, multiplication and transpose. |
-| [Student Management System](https://github.com/Yogesh-dev02/CodeAlpha_StudentManagementSystem) | Student records using structures and binary file handling. |
-| [Bank Management System](https://github.com/Yogesh-dev02/CodeAlpha_BankManagementSystem) | Educational account and transaction management simulation. |
-| [Personal portfolio](https://github.com/Yogesh-dev02/Yogesh-dev02.github.io) | Web portfolio showcasing my education, skills and projects. |
+| MeetMe | Social networking application |
+| Portfolio | Personal developer portfolio |
+| CGPA Calculator | Academic grade calculation and target planning |
+
+## C programming projects
+
+| Repository | Description |
+| --- | --- |
+| [Calculator](https://github.com/Yogesh-dev02/CodeAlpha_Calculator) | Menu-driven arithmetic |
+| [Matrix Operations](https://github.com/Yogesh-dev02/CodeAlpha_MatrixOperations) | Matrix addition, multiplication and transpose |
+| [Student Management](https://github.com/Yogesh-dev02/CodeAlpha_StudentManagementSystem) | Student records and file handling |
+| [Bank Management](https://github.com/Yogesh-dev02/CodeAlpha_BankManagementSystem) | Educational banking simulation |
 
 ## Current focus
 
-- Strengthening programming fundamentals and problem solving.
-- Building responsive web applications.
-- Exploring software and web development internship opportunities.
+- Software and web development
+- Programming fundamentals and problem solving
+- Internship opportunities and practical projects
 
-## Contact
+## Connect
 
-[Connect on LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) or explore my [portfolio](https://yogesh-dev02.github.io/).
+[LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) · [GitHub repositories](https://github.com/Yogesh-dev02?tab=repositories)
