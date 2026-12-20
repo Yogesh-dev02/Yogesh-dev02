@@ -1,40 +1,41 @@
-# Yogesh Srivastava
+<h1 align="center">Yogesh Srivastava</h1>
+<p align="center"><strong>Software developer · BCA student at PSIT Kanpur</strong></p>
+<p align="center">
+  <a href="https://yogesh-dev02.github.io/Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://yogesh-dev02.github.io/Portfolio/resume.pdf">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yogeshsrivastava2630177/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/profile/2630177_Yogesh">HackerRank</a>
+</p>
 
-**Aspiring Software Developer | BCA Student | C & Web Development**
+I build web apps in JavaScript and study how programs store and process data in C. My latest projects focus on real-time communication and academic planning.
 
-[LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) · [HackerRank](https://www.hackerrank.com/profile/2630177_Yogesh)
+**I’m open to software and web development internships**, including remote roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/).
 
-## About me
+## Featured projects
 
-I am pursuing a Bachelor of Computer Applications at PSIT (2026–2029), developing practical programming and problem-solving skills.
+### [MeetMe](https://github.com/Yogesh-dev02/MeetMe) · Social app for web and Android
 
-## Technical skills
+Share a story, start a private chat or join a voice or video call. I used React for the interface, Supabase for backend services and WebRTC for calls.
 
-![Skills](https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode)
+[Open MeetMe](https://meetme-community.pages.dev/) · [Web source](https://github.com/Yogesh-dev02/MeetMe) · [Android source](https://github.com/Yogesh-dev02/MeetMe/tree/meet-me-android)
 
-## Application projects
+### [Gradepath](https://github.com/Yogesh-dev02/CGPA-Calculator) · CGPA calculator and target planner
 
-| Project | Purpose |
+What grades do I need next semester to reach my target? Gradepath uses semester credits to calculate a weighted CGPA and the SGPA needed over the remaining credits. It saves inputs in the browser and works offline after the first visit.
+
+[Try Gradepath](https://yogesh-dev02.github.io/CGPA-Calculator/) · [Calculation logic](https://github.com/Yogesh-dev02/CGPA-Calculator/blob/main/index.html) · [Offline support](https://github.com/Yogesh-dev02/CGPA-Calculator/blob/main/sw.js)
+
+### [Developer portfolio](https://github.com/Yogesh-dev02/Portfolio) · HTML, CSS and JavaScript
+
+Browse projects by category, expand the technical details or download my résumé. I built the responsive layout and theme switcher with plain HTML, CSS and JavaScript.
+
+[Visit the portfolio](https://yogesh-dev02.github.io/Portfolio/) · [View source](https://github.com/Yogesh-dev02/Portfolio)
+
+## Programming in C
+
+| Project | What I practiced |
 | --- | --- |
-| [MeetMe](https://github.com/Yogesh-dev02/MeetMe) | Share stories, chat and make calls on web and Android. |
-| [Portfolio](https://github.com/Yogesh-dev02/Portfolio) | Explore my projects, education and résumé on [my website](https://yogesh-dev02.github.io/Portfolio/). |
-| [CGPA Calculator](https://github.com/Yogesh-dev02/CGPA-Calculator) | Calculate weighted grades and plan your next semester with [Gradepath](https://yogesh-dev02.github.io/CGPA-Calculator/). |
-
-## C programming projects
-
-| Repository | Description |
-| --- | --- |
-| [Calculator](https://github.com/Yogesh-dev02/CodeAlpha_Calculator) | Menu-driven arithmetic |
-| [Matrix Operations](https://github.com/Yogesh-dev02/CodeAlpha_MatrixOperations) | Matrix addition, multiplication and transpose |
-| [Student Management](https://github.com/Yogesh-dev02/CodeAlpha_StudentManagementSystem) | Student records and file handling |
-| [Bank Management](https://github.com/Yogesh-dev02/CodeAlpha_BankManagementSystem) | Educational banking simulation |
-
-## Current focus
-
-- Software and web development
-- Programming fundamentals and problem solving
-- Internship opportunities and practical projects
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/) · [GitHub repositories](https://github.com/Yogesh-dev02?tab=repositories)
+| [Student records](https://github.com/Yogesh-dev02/CodeAlpha_StudentManagementSystem) | Searching, updating and deleting records in a binary file |
+| [Banking simulation](https://github.com/Yogesh-dev02/CodeAlpha_BankManagementSystem) | Validating transactions and saving account balances with C structures |
+| [Matrix operations](https://github.com/Yogesh-dev02/CodeAlpha_MatrixOperations) | Checking dimensions and multiplying matrices using 2D arrays |
+| [Command-line calculator](https://github.com/Yogesh-dev02/CodeAlpha_Calculator) | Handling menu choices and division by zero |
