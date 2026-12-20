@@ -11,6 +11,8 @@ I build web apps in JavaScript and study how programs store and process data in 
 
 **I’m open to software and web development internships**, including remote roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/).
 
+<p align="center"><img src="./profile-motion.svg" width="100%" alt="Build: web development · Learn: C programming · Solve: problem solving" /></p>
+
 ## Featured projects
 
 ### [MeetMe](https://github.com/Yogesh-dev02/MeetMe) · Social app for web and Android
