@@ -41,6 +41,12 @@ Browse projects by category, expand the technical details or download my résum�
 
 [Visit the portfolio](https://yogesh-dev02.github.io/Portfolio/) · [View source](https://github.com/Yogesh-dev02/Portfolio)
 
+### [Interactive Web Calculator](https://github.com/Yogesh-dev02/Interactive-Calculator) · HTML, CSS and JavaScript
+
+A responsive browser calculator supporting keyboard input, decimal arithmetic, operator precedence and calculation error handling. This repository contains a rebuilt implementation with automated tests.
+
+[Source code](https://github.com/Yogesh-dev02/Interactive-Calculator) · [Calculation logic](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/script.js) · [Tests](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/test.js)
+
 ## Programming in C
 
 | Project | What I practiced |
