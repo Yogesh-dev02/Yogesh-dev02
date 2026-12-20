@@ -17,8 +17,8 @@ I am pursuing a Bachelor of Computer Applications at PSIT (2026–2029), develop
 | Project | Purpose |
 | --- | --- |
 | [MeetMe](https://github.com/Yogesh-dev02/MeetMe) | Share stories, chat and make calls on web and Android. |
-| [Portfolio](https://github.com/Yogesh-dev02/Portfolio) | Explore my projects, education and résumé on [my website](https://yogesh-dev02.github.io/). |
-| [CGPA Calculator](https://github.com/Yogesh-dev02/CGPA-Calculator) | Calculate weighted grades and plan your next semester with [Gradepath](https://yogesh-dev02.github.io/gradepath/). |
+| [Portfolio](https://github.com/Yogesh-dev02/Portfolio) | Explore my projects, education and résumé on [my website](https://yogesh-dev02.github.io/Portfolio/). |
+| [CGPA Calculator](https://github.com/Yogesh-dev02/CGPA-Calculator) | Calculate weighted grades and plan your next semester with [Gradepath](https://yogesh-dev02.github.io/CGPA-Calculator/). |
 
 ## C programming projects
 
