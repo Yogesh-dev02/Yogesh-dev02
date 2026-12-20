@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="48" viewBox="0 0 1000 48">
+<title>Animated Git branch and merge</title>
+<style>
+.flow{stroke-dasharray:65 1100;animation:travel 6s linear infinite}
+@keyframes travel{from{stroke-dashoffset:70}to{stroke-dashoffset:-1095}}
+@media(prefers-reduced-motion:reduce){.flow{display:none}}
+</style>
+<defs><linearGradient id="line" gradientUnits="userSpaceOnUse" x2="1000"><stop stop-color="#14b8a6"/><stop offset=".5" stop-color="#378ce5"/><stop offset="1" stop-color="#9564e6"/></linearGradient></defs>
+<g fill="none" stroke="url(#line)" stroke-width="2.6" stroke-linecap="round">
+<path d="M4 33H996M260 33C290 33 290 12 320 12H680C710 12 710 33 740 33" opacity=".5"/>
+<path class="flow" stroke-width="4" d="M4 33H260C290 33 290 12 320 12H680C710 12 710 33 740 33H996"/>
+<path class="flow" style="animation-delay:-3s" stroke-width="4" d="M4 33H996"/>
+</g>
+<circle cx="110" cy="33" r="6" fill="#0f1d3c" stroke="#16b8a8" stroke-width="3"/><circle cx="260" cy="33" r="6" fill="#0f1d3c" stroke="#299cca" stroke-width="3"/><circle cx="415" cy="12" r="6" fill="#0f1d3c" stroke="#378ce5" stroke-width="3"/><circle cx="585" cy="12" r="6" fill="#0f1d3c" stroke="#5f87e1" stroke-width="3"/><circle cx="740" cy="33" r="6" fill="#0f1d3c" stroke="#7e72dc" stroke-width="3"/><circle cx="890" cy="33" r="6" fill="#0f1d3c" stroke="#9668de" stroke-width="3"/>
+</svg>

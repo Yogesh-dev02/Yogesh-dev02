@@ -13,6 +13,8 @@ I build web apps in JavaScript and study how programs store and process data in 
 
 <p align="center"><img src="./profile-motion.svg" width="100%" alt="Build: web development · Learn: C programming · Solve: problem solving" /></p>
 
+<img src="./project-flow.svg" width="100%" alt="" />
+
 ## Featured projects
 
 ### [MeetMe](https://github.com/Yogesh-dev02/MeetMe) · Social app for web and Android
