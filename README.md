@@ -7,7 +7,7 @@
   <a href="https://www.hackerrank.com/profile/2630177_Yogesh">HackerRank</a>
 </p>
 
-I build web apps in JavaScript and study how programs store and process data in C. My latest projects focus on real-time communication and academic planning.
+I build web apps in JavaScript and study how programs store and process data in C. My latest projects focus on real-time communication, academic planning and exploring computer vision.
 
 **I’m open to software and web development internships**, including remote roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/).
 
@@ -46,6 +46,17 @@ Browse projects by category, expand the technical details or download my résum�
 A responsive browser calculator supporting keyboard input, decimal arithmetic, operator precedence and calculation error handling. This repository contains a rebuilt implementation with automated tests.
 
 [Source code](https://github.com/Yogesh-dev02/Interactive-Calculator) · [Calculation logic](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/script.js) · [Tests](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/test.js)
+
+### [AI Virtual Drawing](https://github.com/Yogesh-dev02/AI-Virtual-Drawing) · In development
+
+An exploratory computer vision project aiming to turn hand gestures into digital drawing using a webcam. Implementation is in progress.
+
+## Technical toolkit
+
+- **Languages:** C, JavaScript, HTML, CSS
+- **Application development:** React, Supabase, WebRTC, Capacitor
+- **Developer tools:** Git, GitHub, Android Studio
+- **Currently exploring:** Computer vision and gesture-based interfaces
 
 ## Programming in C
 
