@@ -45,11 +45,19 @@ Browse projects by category, expand the technical details or download my résum�
 
 A responsive browser calculator supporting keyboard input, decimal arithmetic, operator precedence and calculation error handling. This repository contains a rebuilt implementation with automated tests.
 
-[Source code](https://github.com/Yogesh-dev02/Interactive-Calculator) · [Calculation logic](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/script.js) · [Tests](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/test.js)
+[Open Interactive Web Calculator](https://yogesh-dev02.github.io/Interactive-Calculator/) · [Source code](https://github.com/Yogesh-dev02/Interactive-Calculator) · [Calculation logic](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/script.js) · [Tests](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/test.js)
 
-### [AI Virtual Drawing](https://github.com/Yogesh-dev02/AI-Virtual-Drawing) · In development
+### [AirCanvas — AI Virtual Drawing](https://github.com/Yogesh-dev02/AI-Virtual-Drawing) · Computer vision
 
-An exploratory computer vision project aiming to turn hand gestures into digital drawing using a webcam. Implementation is in progress.
+A browser drawing studio with MediaPipe hand tracking, pinch-to-draw gestures, mouse controls, undo and PNG export.
+
+[Open AirCanvas](https://yogesh-dev02.github.io/AI-Virtual-Drawing/) · [Hand gesture guide](https://yogesh-dev02.github.io/Portfolio/projects/#aircanvas)
+
+### TrendPilot and NoticeGap
+
+[TrendPilot — business forecasting and cost planning](https://trendpilot-studio.pages.dev/) · [NoticeGap — multilingual notice comparison](https://noticegap-parallax.itz-yogesh-06.chatgpt.site/)
+
+[All live app guides](https://yogesh-dev02.github.io/Portfolio/projects/)
 
 ## Technical toolkit
 
