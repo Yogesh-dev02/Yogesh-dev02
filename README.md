@@ -57,7 +57,7 @@ A browser drawing studio with MediaPipe hand tracking, pinch-to-draw gestures, m
 
 [TrendPilot — business forecasting and cost planning](https://trendpilot-studio.pages.dev/) · [NoticeGap — multilingual notice comparison](https://noticegap-parallax.itz-yogesh-06.chatgpt.site/)
 
-[All live app guides](https://yogesh-dev02.github.io/Portfolio/projects/)
+[All software projects and guides](https://yogesh-dev02.github.io/Portfolio/projects/)
 
 ## Technical toolkit
 
@@ -67,6 +67,13 @@ A browser drawing studio with MediaPipe hand tracking, pinch-to-draw gestures, m
 - **Currently exploring:** Computer vision and gesture-based interfaces
 
 ## Programming in C
+
+- [Basic Calculator in C — example and setup](https://yogesh-dev02.github.io/Portfolio/projects/c-calculator/)
+- [Matrix Operations in C — example and setup](https://yogesh-dev02.github.io/Portfolio/projects/c-matrix-operations/)
+- [Student Management System in C — example and setup](https://yogesh-dev02.github.io/Portfolio/projects/c-student-management/)
+- [Bank Account Management System in C — example and setup](https://yogesh-dev02.github.io/Portfolio/projects/c-bank-management/)
+
+[Meet Me Community guide](https://yogesh-dev02.github.io/Portfolio/projects/meetme-community/) · [CredVault project concept](https://yogesh-dev02.github.io/Portfolio/projects/credvault/)
 
 | Project | What I practiced |
 | --- | --- |
