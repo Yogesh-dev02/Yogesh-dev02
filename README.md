@@ -1,4 +1,4 @@
-<p align="center"><img src="./profile-banner.svg" width="100%" alt="Yogesh Srivastava — Software Developer" /></p>
+<h1 align="center"><img src="./profile-banner.svg" width="100%" alt="Yogesh Srivastava — Software Developer" /></h1>
 <p align="center"><strong>BCA student at PSIT Kanpur · Class of 2029</strong></p>
 <p align="center">
   <a href="https://yogesh-dev02.github.io/Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
