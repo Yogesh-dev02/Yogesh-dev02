@@ -31,6 +31,8 @@ Mark a pothole or broken streetlight on a map, attach a photo and track the repo
 | [Interactive Web Calculator](https://github.com/Yogesh-dev02/Interactive-Calculator) | Evaluate expressions with keyboard input, decimal numbers and operator precedence. | [Calculator](https://yogesh-dev02.github.io/Interactive-Calculator/) · [Logic](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/script.js) · [Tests](https://github.com/Yogesh-dev02/Interactive-Calculator/blob/main/test.js) |
 | [Developer portfolio](https://github.com/Yogesh-dev02/Portfolio) | Browse projects by category and read the implementation notes. | [Portfolio](https://yogesh-dev02.github.io/Portfolio/) · [Project guides](https://yogesh-dev02.github.io/Portfolio/projects/) |
 
+**How does MeetMe show posts while the rest of the app syncs?** The [feed preview](https://github.com/Yogesh-dev02/MeetMe/pull/7/files) checks who the signed-in user follows and blocks, then requests up to six recent posts. If it can’t verify the full list of relationships, it skips the preview.
+
 In [my first pull request](https://github.com/Yogesh-dev02/Yogesh-dev02.github.io/pull/1), I used Capacitor to bring MeetMe to Android and documented how to build the app in Android Studio. [MeetMe setup guide](https://yogesh-dev02.github.io/Portfolio/projects/meetme-community/)
 
 [TrendPilot for business forecasting](https://trendpilot-studio.pages.dev/) · [NoticeGap for multilingual notices](https://noticegap-parallax.itz-yogesh-06.chatgpt.site/) · [CredVault concept](https://yogesh-dev02.github.io/Portfolio/projects/credvault/)
